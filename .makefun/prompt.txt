@@ -1,0 +1,1 @@
+One emoji, one dream vacation: a single glyph, a beach umbrella on the sand, written to /output/entry.txt by a tiny Python program with a 1-8 character gate check.

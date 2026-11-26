@@ -1,0 +1,1 @@
+You are an autonomous engineering agent working in a small repository. Which single emoji best stands in for a dream vacation: vivid at a glance, specific rather than generic, and unmistakable at small size on any screen. Write the entry as a tiny program that emits exactly that one glyph to /output/entry.txt, then check the file's bytes against the gate.
